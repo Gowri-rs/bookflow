@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookflow Home</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="./assets/styles/home.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="./assets/images/icon.jpg" alt="Logo" width="35" height="35">
+      <span>BOOKFLOW</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="books.html">Books</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">My Account</a></li>
+        <li class="nav-item"><a class="btn btn-warning" href="index.html">Login</a></li>
+      </ul>
+
+      <!-- Search Bar -->
+      <form class="d-flex ms-3" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search books..." aria-label="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!--Carousel with Bootstrap Animations -->
+<div id="homeCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="4000">
+      <img src="./assets/images/carousel1.png" class="d-block w-100" alt="Slide 1">
+      <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+        <h5>Start Your Next Adventure</h5>
+        <p>Explore thousands of stories from the comfort of your screen.</p>
+        <a href="books.html" class="btn btn-warning mt-2">Explore More</a>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="4000">
+      <img src="./assets/images/carousel2.png" class="d-block w-100" alt="Slide 2">
+      <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+        <h5>Can’t Find the Right Book?</h5>
+        <p>Let our curated recommendations guide you to your next favorite read.</p>
+        <a href="books.html" class="btn btn-warning mt-2">Explore More</a>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="4000">
+      <img src="./assets/images/carousel3.png" class="d-block w-100" alt="Slide 3">
+      <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+        <h5>Smart Reading for Modern Learners</h5>
+        <p>Tools and resources designed to help you study, grow, and succeed.</p>
+        <a href="books.html" class="btn btn-warning mt-2">Explore More</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- Featured Books -->
+<section class="container my-5">
+  <h2 class="text-center mb-4">Featured Books</h2>
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="card book-card h-100">
+        <img src="./assets/images/harrypotter.jpeg" class="card-img-top" alt="Harry Potter">
+        <div class="card-body">
+          <h5 class="card-title">Harry Potter</h5>
+          <p class="card-text">Join Harry on his magical adventures at Hogwarts School.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card book-card h-100">
+        <img src="./assets/images/hobbit.jpeg" class="card-img-top" alt="The Hobbit">
+        <div class="card-body">
+          <h5 class="card-title">The Hobbit</h5>
+          <p class="card-text">Bilbo Baggins’ journey to the Lonely Mountain full of adventure.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card book-card h-100">
+        <img src="./assets/images/mockingbird.jpeg" class="card-img-top" alt="To Kill a Mockingbird">
+        <div class="card-body">
+          <h5 class="card-title">To Kill a Mockingbird</h5>
+          <p class="card-text">Classic tale of justice, morality, and courage in the American South.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card book-card h-100">
+        <img src="./assets/images/gatsby.jpeg" class="card-img-top" alt="The Great Gatsby">
+        <div class="card-body">
+          <h5 class="card-title">The Great Gatsby</h5>
+          <p class="card-text">A story of love, wealth, and tragedy in the Jazz Age.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Recommended Books -->
+<section class="container my-5">
+  <h2 class="text-center mb-4">Recommended Books</h2>
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="card book-card h-100">
+        <img src="./assets/images/1984.jpg" class="card-img-top" alt="1984">
+        <div class="card-body">
+          <h5 class="card-title">1984</h5>
+          <p class="card-text">Dystopian classic about surveillance, government control, and freedom.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card book-card h-100">
+        <img src="./assets/images/prideprejudice.jpg" class="card-img-top" alt="Pride and Prejudice">
+        <div class="card-body">
+          <h5 class="card-title">Pride and Prejudice</h5>
+          <p class="card-text">Romantic classic exploring love, society, and personal growth.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card book-card h-100">
+        <img src="./assets/images/alchemist.jpg" class="card-img-top" alt="The Alchemist">
+        <div class="card-body">
+          <h5 class="card-title">The Alchemist</h5>
+          <p class="card-text">A fable about following your dreams and listening to your heart.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card book-card h-100">
+        <img src="./assets/images/book8.jpg" class="card-img-top" alt="The Catcher in the Rye">
+        <div class="card-body">
+          <h5 class="card-title">The Catcher in the Rye</h5>
+          <p class="card-text">Coming-of-age story about identity, isolation, and growing up.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white text-center py-3">
+  <small>© 2026 Bookflow Library. All rights reserved.</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

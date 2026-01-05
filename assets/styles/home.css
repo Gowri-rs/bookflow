@@ -1,0 +1,52 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand span {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Carousel */
+.carousel-item img {
+  height: 60vh;
+  object-fit: cover;
+  transition: transform 1s ease;
+}
+
+.carousel-item.active img {
+  transform: scale(1.05);
+}
+
+.carousel-caption {
+  background-color: rgba(0,0,0,0.5);
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+/* Book cards */
+.book-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.book-card img {
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h2 {
+  font-weight: 600;
+  color: #343a40;
+}
+
+/* Navbar Search */
+form .form-control {
+  border-radius: 0.25rem;
+}
